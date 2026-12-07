@@ -365,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/sandeepkm45/leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1382-balance-a-binary-search-tree](https://github.com/sandeepkm45/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 | [1753-maximum-score-from-removing-stones](https://github.com/sandeepkm45/leetcode/tree/master/1753-maximum-score-from-removing-stones) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sandeepkm45/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sandeepkm45/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/sandeepkm45/leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/sandeepkm45/leetcode/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/sandeepkm45/leetcode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/sandeepkm45/leetcode/tree/master/0509-fibonacci-number) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sandeepkm45/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sandeepkm45/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/sandeepkm45/leetcode/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/sandeepkm45/leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Memoization
@@ -677,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sandeepkm45/leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sandeepkm45/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sandeepkm45/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sandeepkm45/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sandeepkm45/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sandeepkm45/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/sandeepkm45/leetcode/tree/master/2409-count-days-spent-together) |
