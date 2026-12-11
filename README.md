@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sandeepkm45/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/sandeepkm45/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sandeepkm45/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0554-brick-wall](https://github.com/sandeepkm45/leetcode/tree/master/0554-brick-wall) |
 | [0704-binary-search](https://github.com/sandeepkm45/leetcode/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/sandeepkm45/leetcode/tree/master/0729-my-calendar-i) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sandeepkm45/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sandeepkm45/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sandeepkm45/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sandeepkm45/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0554-brick-wall](https://github.com/sandeepkm45/leetcode/tree/master/0554-brick-wall) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sandeepkm45/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/sandeepkm45/leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1357-apply-discount-every-n-orders](https://github.com/sandeepkm45/leetcode/tree/master/1357-apply-discount-every-n-orders) |
