@@ -702,6 +702,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sandeepkm45/leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/sandeepkm45/leetcode/tree/master/0344-reverse-string) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sandeepkm45/leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/sandeepkm45/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sandeepkm45/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sandeepkm45/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sandeepkm45/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
