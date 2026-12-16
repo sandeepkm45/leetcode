@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/sandeepkm45/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/sandeepkm45/leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sandeepkm45/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sandeepkm45/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2043-simple-bank-system](https://github.com/sandeepkm45/leetcode/tree/master/2043-simple-bank-system) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/sandeepkm45/leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/sandeepkm45/leetcode/tree/master/2183-count-array-pairs-divisible-by-k) |
@@ -708,6 +709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/sandeepkm45/leetcode/tree/master/0344-reverse-string) |
 | [0848-shifting-letters](https://github.com/sandeepkm45/leetcode/tree/master/0848-shifting-letters) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sandeepkm45/leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sandeepkm45/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sandeepkm45/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sandeepkm45/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sandeepkm45/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
