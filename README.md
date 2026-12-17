@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/sandeepkm45/leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sandeepkm45/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/sandeepkm45/leetcode/tree/master/2183-count-array-pairs-divisible-by-k) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/sandeepkm45/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sandeepkm45/leetcode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/sandeepkm45/leetcode/tree/master/2256-minimum-average-difference) |
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/sandeepkm45/leetcode/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1753-maximum-score-from-removing-stones](https://github.com/sandeepkm45/leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sandeepkm45/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sandeepkm45/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/sandeepkm45/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/sandeepkm45/leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/sandeepkm45/leetcode/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeepkm45/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -622,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/sandeepkm45/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/sandeepkm45/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1753-maximum-score-from-removing-stones](https://github.com/sandeepkm45/leetcode/tree/master/1753-maximum-score-from-removing-stones) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/sandeepkm45/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/sandeepkm45/leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sandeepkm45/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Merge Sort
