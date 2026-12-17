@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sandeepkm45/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/sandeepkm45/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/sandeepkm45/leetcode/tree/master/0881-boats-to-save-people) |
+| [0925-long-pressed-name](https://github.com/sandeepkm45/leetcode/tree/master/0925-long-pressed-name) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/sandeepkm45/leetcode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sandeepkm45/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/sandeepkm45/leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
@@ -711,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sandeepkm45/leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/sandeepkm45/leetcode/tree/master/0344-reverse-string) |
 | [0848-shifting-letters](https://github.com/sandeepkm45/leetcode/tree/master/0848-shifting-letters) |
+| [0925-long-pressed-name](https://github.com/sandeepkm45/leetcode/tree/master/0925-long-pressed-name) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sandeepkm45/leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/sandeepkm45/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sandeepkm45/leetcode/tree/master/1844-replace-all-digits-with-characters) |
