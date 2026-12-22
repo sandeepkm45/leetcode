@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/sandeepkm45/leetcode/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/sandeepkm45/leetcode/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sandeepkm45/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeepkm45/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3804-number-of-centered-subarrays](https://github.com/sandeepkm45/leetcode/tree/master/3804-number-of-centered-subarrays) |
 | [3945-digit-frequency-score](https://github.com/sandeepkm45/leetcode/tree/master/3945-digit-frequency-score) |
 ## Sorting
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/sandeepkm45/leetcode/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [2740-find-the-value-of-the-partition](https://github.com/sandeepkm45/leetcode/tree/master/2740-find-the-value-of-the-partition) |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/sandeepkm45/leetcode/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeepkm45/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeepkm45/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/sandeepkm45/leetcode/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Quicksort
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/sandeepkm45/leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/sandeepkm45/leetcode/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/sandeepkm45/leetcode/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeepkm45/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeepkm45/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sandeepkm45/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Prefix Sum
@@ -499,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3046-split-the-array](https://github.com/sandeepkm45/leetcode/tree/master/3046-split-the-array) |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/sandeepkm45/leetcode/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/sandeepkm45/leetcode/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeepkm45/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -747,6 +751,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2788-split-strings-by-separator](https://github.com/sandeepkm45/leetcode/tree/master/2788-split-strings-by-separator) |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/sandeepkm45/leetcode/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3498-reverse-degree-of-a-string](https://github.com/sandeepkm45/leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeepkm45/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sandeepkm45/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeepkm45/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/sandeepkm45/leetcode/tree/master/3894-traffic-signal-color) |
