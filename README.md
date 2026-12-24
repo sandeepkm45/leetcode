@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/sandeepkm45/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/sandeepkm45/leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/sandeepkm45/leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sandeepkm45/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/sandeepkm45/leetcode/tree/master/0326-power-of-three) |
 | [0384-shuffle-an-array](https://github.com/sandeepkm45/leetcode/tree/master/0384-shuffle-an-array) |
 | [0445-add-two-numbers-ii](https://github.com/sandeepkm45/leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -626,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sandeepkm45/leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sandeepkm45/leetcode/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
