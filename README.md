@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/sandeepkm45/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2788-split-strings-by-separator](https://github.com/sandeepkm45/leetcode/tree/master/2788-split-strings-by-separator) |
 | [2899-last-visited-integers](https://github.com/sandeepkm45/leetcode/tree/master/2899-last-visited-integers) |
+| [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/sandeepkm45/leetcode/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
 | [2961-double-modular-exponentiation](https://github.com/sandeepkm45/leetcode/tree/master/2961-double-modular-exponentiation) |
 | [3046-split-the-array](https://github.com/sandeepkm45/leetcode/tree/master/3046-split-the-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sandeepkm45/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -415,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sandeepkm45/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sandeepkm45/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/sandeepkm45/leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+| [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/sandeepkm45/leetcode/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/sandeepkm45/leetcode/tree/master/3081-replace-question-marks-in-string-to-minimize-its-value) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/sandeepkm45/leetcode/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeepkm45/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
