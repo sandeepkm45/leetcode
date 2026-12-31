@@ -570,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0765-couples-holding-hands](https://github.com/sandeepkm45/leetcode/tree/master/0765-couples-holding-hands) |
+| [1791-find-center-of-star-graph](https://github.com/sandeepkm45/leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Stack
 |  |
 | ------- |
